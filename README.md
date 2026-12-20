@@ -3,5 +3,4 @@
 - HTML5
 - Git
 - GitHub
-- 
-**Skillwill College**
+- **Skillwill College**
